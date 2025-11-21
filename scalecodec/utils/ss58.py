@@ -23,7 +23,7 @@
 """
 from typing import Optional, Union
 
-import base58
+import scalecodec.base58 as base58
 from hashlib import blake2b
 
 from scalecodec.base import ScaleBytes, RuntimeConfiguration
