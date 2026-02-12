@@ -43,7 +43,7 @@ elif environ.get("GITHUB_REF"):
     version = environ["GITHUB_REF"].replace("refs/tags/v", "")
 else:
     # raise ValueError('Missing commit tag, can\'t set version')
-    version = "v2.0.0a2-ht"
+    version = "2.0.0a2.dev0"
 
 
 here = path.abspath(path.dirname(__file__))
